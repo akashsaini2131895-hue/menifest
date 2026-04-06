@@ -36,7 +36,7 @@
              revision="scarthgap" />
 
     <!-- meta-my-layer -->
-    <project name="akashsaini2131895-hue/bb-layer"
+    <project name="akashsaini2131895-hue/bb-layer.git"
              path="sources/meta-my-layer"
              revision="main" />
 
