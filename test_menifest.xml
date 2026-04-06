@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <!-- Remotes -->
+    <remote name="github"
+            fetch="https://github.com/" />
+
+    <remote name="yocto"
+            fetch="https://git.yoctoproject.org/" />
+
+    <!-- Default -->
+    <default remote="github"
+             revision="main"
+             sync-j="4" />
+
+    <!-- Poky -->
+    <project name="akashsaini2131895-hue/poky.git"
+             path="sources/poky"
+             revision="main" />
+
+    <!-- meta-arm -->
+    <project name="meta-arm"
+             path="sources/meta-arm"
+             remote="yocto"
+             revision="scarthgap" />
+
+    <!-- meta-ti -->
+    <project name="meta-ti"
+             path="sources/meta-ti"
+             remote="yocto"
+             revision="scarthgap" />
+
+    <!-- meta-openembedded -->
+    <project name="openembedded/meta-openembedded.git"
+             path="sources/meta-openembedded"
+             revision="scarthgap" />
+
+    <!-- meta-my-layer -->
+    <project name="akashsaini2131895-hue/yocto_build"
+             path="sources/meta-my-layer"
+             revision="main" />
+
+</manifest>
